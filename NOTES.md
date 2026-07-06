@@ -10,4 +10,4 @@ Original code wrongly allowed Canon DSLR Camera from 2026-01-09 to 2026-01-12; t
 
 ## AI use
 
-I used AI to help inspect the small codebase, identify the likely bug locations, and keep the fixes focused. I checked the output by reading each changed code path and running Flask test-client requests for overlapping bookings, same-day pricing, and maintenance equipment availability/booking.
+I used AI(Codex + Obisidian) to help inspect the small codebase, identify the likely bug locations, and keep the fixes focused. The changes were checked by reviewing each changed code path and running Flask test-client requests to confirm that overlapping bookings are blocked, same-day rentals are charged for one day, and maintenance equipment is hidden and cannot be booked.
